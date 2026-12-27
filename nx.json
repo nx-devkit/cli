@@ -5,11 +5,11 @@
     "default": {
       "runner": "nx-cloud",
       "options": {
-        "cacheableOperations": ["build", "lint", "test", "e2e"],
-        "accessToken": "MWZmYTAwNWMtMmNhNC00NGQwLTk1ZDktYjE1Mjk4ZjZlYzllfHJlYWQtd3JpdGU="
+        "cacheableOperations": ["build", "lint", "test", "e2e"]
       }
     }
   },
+  "nxCloudId": "64baf491125b8940743d43eb",
   "targetDefaults": {
     "build": {
       "dependsOn": ["^build", "lint"],
